@@ -16,11 +16,11 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-Other      9 hrs 26 mins         ██████████▒░░░░░░░░░░░░░░   41.38 %
-Markdown   8 hrs 2 mins          ████████▓░░░░░░░░░░░░░░░░   35.25 %
-Python     2 hrs 26 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.70 %
-Text       1 hr 19 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.78 %
-SQL        1 hr 19 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.77 %
+Other      10 hrs 19 mins        █████████▓░░░░░░░░░░░░░░░   39.10 %
+Markdown   9 hrs 6 mins          ████████▓░░░░░░░░░░░░░░░░   34.50 %
+Python     3 hrs 39 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.84 %
+Text       1 hr 41 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.43 %
+SQL        1 hr 19 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   04.99 %
 ```
 
 <!--END_SECTION:waka-->
